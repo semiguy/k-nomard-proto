@@ -26,7 +26,8 @@
       "Bash(git init:*)",
       "Bash(git config:*)",
       "Bash(set GIT_CONFIG_PARAMETERS=\"''safe.directory=F:/03_Claude_Code_Workspace/k-nomard-proto''\")",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd custom Claude commands and K-Nomad project foundation\n\n- Add /decompose command: 문제 분해 도구 \\(작업 세분화\\)\n- Add /solve-issue command: GitHub 이슈 해결 플래너\n- Initialize K-Nomad digital nomad platform\n  - Next.js 16 with App Router and React 19\n  - Tailwind CSS + Radix UI components\n  - Supabase authentication integration\n  - City listing with search and filtering\n  - Mock data for 8 Korean cities\n- Add project documentation \\(PLAN.md, SPEC.md, analysis.md\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   }
 }
