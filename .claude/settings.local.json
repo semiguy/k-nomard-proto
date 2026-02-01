@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(rm:*)",
+      "Bash(claude mcp add context7 -- npx -y @upstash/context7-mcp)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(taskkill //F //PID 16288)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run build:*)",
+      "Bash(taskkill //F //PID 32520)",
+      "Bash(tree:*)",
+      "Bash(dir:*)",
+      "Bash(ls -1 \"F:\\\\03_Claude_Code_Workspace\\\\k-nomard-proto\\\\src\\\\app\\\\cities\"\" 2>/dev/null | grep -v ''^\\\\.'' || echo \"Directory not found or empty \")",
+      "Bash(npx next lint:*)",
+      "Bash(node -e:*)",
+      "Bash(del /f \"src\\\\components\\\\home\\\\PopularTags.tsx\" \"src\\\\components\\\\home\\\\ThemeCard.tsx\" \"src\\\\components\\\\home\\\\RecommendationSection.tsx\" \"src\\\\components\\\\layout\\\\Sidebar.tsx\")",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(set GIT_CONFIG_PARAMETERS=\"''safe.directory=F:/03_Claude_Code_Workspace/k-nomard-proto''\")",
+      "Bash(git add:*)"
+    ]
+  }
+}
